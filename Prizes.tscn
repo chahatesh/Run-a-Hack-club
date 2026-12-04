@@ -1,0 +1,212 @@
+[gd_scene format=3 uid="uid://c80ryq2qxtkqw"]
+
+[ext_resource type="Script" uid="uid://bmjl44p60f1uq" path="res://prizes.gd" id="1_6emor"]
+[ext_resource type="Script" uid="uid://bk0moc5mcpbwb" path="res://ImportText.gd" id="1_314ey"]
+[ext_resource type="Script" uid="uid://cf26ety47dbwb" path="res://back_button.gd" id="2_spd5t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kwhk3"]
+bg_color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jht4r"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q78k4"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8e3vu"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogkuo"]
+bg_color = Color(0.34509805, 0.11764706, 0.14901961, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[node name="Node2D" type="Node2D" unique_id=1339446011]
+script = ExtResource("1_6emor")
+
+[node name="Panel" type="Panel" parent="." unique_id=537662536]
+offset_right = 1156.0
+offset_bottom = 650.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kwhk3")
+
+[node name="ProgramNameImport" type="Label" parent="Panel" unique_id=1505012260 node_paths=PackedStringArray("program_label")]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 14.0
+offset_right = 280.0
+offset_bottom = 53.0
+theme_override_font_sizes/font_size = 28
+script = ExtResource("1_314ey")
+program_label = NodePath(".")
+
+[node name="BackButton" type="Button" parent="Panel" unique_id=2069001569]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 546.0
+offset_right = 211.0
+offset_bottom = 629.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_jht4r")
+text = "Back"
+script = ExtResource("2_spd5t")
+
+[node name="NextButton" type="Button" parent="Panel" unique_id=652587034]
+layout_mode = 0
+offset_left = 892.0
+offset_top = 543.0
+offset_right = 1139.0
+offset_bottom = 633.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_q78k4")
+text = "Continue"
+
+[node name="Panel" type="Panel" parent="Panel" unique_id=1626449081]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 131.0
+offset_right = 1111.0
+offset_bottom = 523.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8e3vu")
+
+[node name="LengthOfProgramSlider" type="VSlider" parent="Panel/Panel" unique_id=1533829513]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 93.0
+offset_right = 114.0
+offset_bottom = 370.0
+min_value = 7.0
+max_value = 90.0
+value = 30.0
+
+[node name="LegnthOfProgram" type="Label" parent="Panel/Panel" unique_id=2027222721]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 9.0
+offset_right = 129.0
+offset_bottom = 84.0
+theme_override_font_sizes/font_size = 26
+text = "Length of
+program"
+
+[node name="TypeOfProgram" type="Label" parent="Panel/Panel" unique_id=1941735476]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 189.0
+offset_right = 415.0
+offset_bottom = 286.0
+theme_override_font_sizes/font_size = 34
+text = "Type of
+ program"
+horizontal_alignment = 1
+
+[node name="ProgramPrizes" type="OptionButton" parent="Panel/Panel" unique_id=1884775897]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 101.0
+offset_right = 462.0
+offset_bottom = 159.0
+search_bar_min_item_count = 4
+item_count = 5
+popup/item_0/text = "Stickers & Swag"
+popup/item_0/id = 0
+popup/item_1/text = "Gift Cards"
+popup/item_1/id = 1
+popup/item_2/text = "Hardware Kits"
+popup/item_2/id = 2
+popup/item_3/text = "Project Grants"
+popup/item_3/id = 3
+popup/item_4/text = "3D Printers & Electronics"
+popup/item_4/id = 4
+
+[node name="Panel" type="Panel" parent="Panel/Panel" unique_id=52028626]
+layout_mode = 0
+offset_left = 617.0
+offset_top = 103.0
+offset_right = 979.0
+offset_bottom = 299.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ogkuo")
+
+[node name="PopularityLabel" type="Label" parent="Panel/Panel/Panel" unique_id=49612834]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 74.0
+offset_right = 188.0
+offset_bottom = 116.0
+theme_override_font_sizes/font_size = 30
+text = "Popularity : "
+
+[node name="BudgetLabel" type="Label" parent="Panel/Panel/Panel" unique_id=562987484]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 138.0
+offset_right = 142.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 30
+text = "Budget : "
+
+[node name="DifficultyLabel" type="Label" parent="Panel/Panel/Panel" unique_id=574606788]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 10.0
+offset_right = 170.0
+offset_bottom = 52.0
+theme_override_font_sizes/font_size = 30
+text = "Difficulty : "
+
+[node name="Line2D" type="Line2D" parent="Panel/Panel" unique_id=1583892384]
+points = PackedVector2Array(540, 392, 540, 0)
+closed = true
+width = 6.0
+default_color = Color(0.34509805, 0.11764706, 0.14901961, 1)
+
+[node name="ProgramType" type="OptionButton" parent="Panel/Panel" unique_id=1601149657]
+layout_mode = 0
+offset_left = 225.0
+offset_top = 295.0
+offset_right = 459.0
+offset_bottom = 353.0
+search_bar_min_item_count = 4
+item_count = 5
+popup/item_0/text = "Hardware"
+popup/item_0/id = 0
+popup/item_1/text = "Software"
+popup/item_1/id = 1
+popup/item_2/text = "Game Development"
+popup/item_2/id = 2
+popup/item_3/text = "CAD"
+popup/item_3/id = 3
+popup/item_4/text = "Anything"
+popup/item_4/id = 4
+
+[node name="PrizeLabel" type="Label" parent="Panel/Panel" unique_id=2031389253]
+layout_mode = 0
+offset_left = 295.0
+offset_top = 43.0
+offset_right = 392.0
+offset_bottom = 90.0
+theme_override_font_sizes/font_size = 34
+text = "Prizes"
+
+[node name="Label" type="Label" parent="Panel" unique_id=342464153]
+layout_mode = 0
+offset_left = 314.0
+offset_top = 17.0
+offset_right = 998.0
+offset_bottom = 120.0
+theme_override_font_sizes/font_size = 75
+text = "Prizes and Funding"

@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://cvhwl3n8dq7j6"]
+
+[ext_resource type="Script" uid="uid://bk6adjnods7oa" path="res://export_text.gd" id="1_gb57i"]
+[ext_resource type="Script" uid="uid://hk2vguqfxtbm" path="res://create_program.gd" id="2_hi1e6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kwhk3"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jht4r"]
+bg_color = Color(0.496875, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q78k4"]
+bg_color = Color(0.49803922, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogkuo"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8e3vu"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[node name="CreateProgram" type="Node2D" unique_id=230156909]
+script = ExtResource("2_hi1e6")
+
+[node name="Background" type="ColorRect" parent="." unique_id=419732480]
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+
+[node name="NameLabel" type="Label" parent="." unique_id=206305570]
+offset_left = 23.0
+offset_top = 11.0
+offset_right = 1142.0
+offset_bottom = 114.0
+theme_override_font_sizes/font_size = 70
+text = "Every great program has a Name"
+
+[node name="Panel" type="Panel" parent="." unique_id=1015980063]
+offset_left = 407.0
+offset_top = 115.0
+offset_right = 747.0
+offset_bottom = 529.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_kwhk3")
+
+[node name="ProgramName" type="TextEdit" parent="Panel" unique_id=1159543215]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 88.0
+offset_right = 320.0
+offset_bottom = 145.0
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_jht4r")
+placeholder_text = " e.g. Stardance"
+script = ExtResource("1_gb57i")
+
+[node name="IdeaLabel" type="Label" parent="Panel" unique_id=534591120]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 161.0
+offset_right = 208.0
+offset_bottom = 218.0
+theme_override_font_sizes/font_size = 41
+text = "Idea"
+
+[node name="ProgramIdea" type="TextEdit" parent="Panel" unique_id=2074378190]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 223.0
+offset_right = 320.0
+offset_bottom = 400.0
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_q78k4")
+placeholder_text = "e.g. It will fund peoples projects and give many prizes"
+autowrap_mode = 2
+
+[node name="Title" type="Label" parent="Panel" unique_id=1253027503]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 23.0
+offset_right = 320.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 41
+text = "Program Name"
+
+[node name="WarningLabel" type="Label" parent="Panel" unique_id=1844353966]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 438.0
+offset_right = 339.0
+offset_bottom = 506.0
+
+[node name="BackButton" type="Button" parent="." unique_id=1426247664]
+offset_left = 20.0
+offset_top = 534.0
+offset_right = 206.0
+offset_bottom = 630.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_ogkuo")
+text = " Back"
+
+[node name="ContiuneButton" type="Button" parent="." unique_id=1133105855]
+offset_left = 883.0
+offset_top = 529.0
+offset_right = 1137.0
+offset_bottom = 630.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_8e3vu")
+text = "Continue"

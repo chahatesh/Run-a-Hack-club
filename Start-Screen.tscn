@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b0yjl0r4lbkse"]
+
+[ext_resource type="Script" uid="uid://d0xxim6fjmg8n" path="res://start_screen.gd" id="1_fyxaj"]
+
+[node name="MainMenu" type="Node2D" unique_id=947174322]
+script = ExtResource("1_fyxaj")
+
+[node name="Background" type="ColorRect" parent="." unique_id=383711109]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+
+[node name="BackgroundImage" type="TextureRect" parent="." unique_id=1661949204]
+offset_top = 1.0
+offset_right = 1152.0
+offset_bottom = 649.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2039517323]
+offset_left = 118.0
+offset_top = 88.0
+offset_right = 1058.0
+offset_bottom = 544.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1475575182]
+layout_mode = 2
+
+[node name="MainLable" type="Label" parent="CenterContainer/VBoxContainer" unique_id=755858388]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 100
+text = "Run a Hack Club"
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1436389989]
+layout_mode = 2
+theme_override_colors/icon_normal_color = Color(0.59375, 0.21152343, 0.21152343, 1)
+theme_override_font_sizes/font_size = 75
+text = "Start"
