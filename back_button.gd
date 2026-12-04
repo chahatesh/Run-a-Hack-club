@@ -1,12 +1,11 @@
 extends Button
 
 func _ready():
-	pressed.connect(_on_start_pressed)
+	pressed.connect(back)
 	$"../NextButton".pressed.connect(next)
 
-func _on_start_pressed():
-	print("Going back")
+func back():
 	get_tree().change_scene_to_file("res://create_program.tscn")
 
 func next():
-	print("Place holder")
+	get_tree().change_scene_to_file("res://Conformation.tscn")

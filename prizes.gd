@@ -51,6 +51,14 @@ func update_stats():
 
 	if prize_index < 0 or prize_index >= prize_cost.size():
 		return
+	
+	GameData.program_type = program_type.get_item_text(type_index)
+	GameData.program_prize = program_prizes.get_item_text(prize_index)
+	GameData.program_length = program_length
+
+	GameData.budget = budget
+	GameData.popularity = popularity
+	GameData.difficulty = difficulty
 
 	budget = roundi(
 		(1000 + type_cost[type_index] + prize_cost[prize_index])
