@@ -1,0 +1,25 @@
+---
+title: "Run a Hack CLub"
+author: "Chahatesh"
+description: "A game where you can simulate your own hack club program."
+created_at: "2026-12-4"
+---
+And for each session:
+
+## December 5th: Starting screens complete
+
+So, I made like the startup and starting pages, where it's like the name of your program, what does your program do, and the confirmation. Okay, this is kind of hard actually, because I never really did godot before.
+
+![Pages](Images/DiffrentPages.png)
+
+**Total time: 4h**
+
+## December 6th: Starting of core gameplay
+
+So the core gameplay idea is to essentially get projects, review them, and then gain money from that so we can automate the process and such. Okay, so currently I'm just gonna make like the actual review manual before we add anything automatic or make this more advanced.
+
+So I spent a bit of time, I added all the UI and such and started coding. But I got burnt out so I'm gonna complete the code tomorrow.
+
+![Image of page](Images/CoreGameplay.png)
+
+**Total time: 1.5h**
