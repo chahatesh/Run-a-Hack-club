@@ -23,3 +23,11 @@ So I spent a bit of time, I added all the UI and such and started coding. But I 
 ![Image of page](Images/CoreGameplay.png)
 
 **Total time: 1.5h**
+
+## December 18th: Core Game is done 
+
+I spent a bunch of time finishing up the code I ran into a few problems during testing, but ChatGPT and I were able to fix them in no time. I also started working on an upgrades section for things like auto reviews more cash and more.
+
+![Image of page](Images/GamePlayTest.png)
+
+**Total time: 1.7h**
