@@ -31,3 +31,14 @@ I spent a bunch of time finishing up the code I ran into a few problems during t
 ![Image of page](Images/GamePlayTest.png)
 
 **Total time: 1.7h**
+
+## December 19th: Started upgrades
+So I spent a bit of time first of all building the actual layout for the upgrade section. I finished it. I think it looks pretty good.
+
+Then I started coding it. I thought like most games have a fixed upgrade. I think mine should be more like dynamic and random.
+
+Kind of like gambling which is really fun. So, yeah, I started coding a bit on that, but I'm going to finish that tomorrow.
+
+![Image of page](Images/UpgradePanel.png)
+
+**Total time: 1.5h**
