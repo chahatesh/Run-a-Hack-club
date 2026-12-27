@@ -46,5 +46,5 @@ Kind of like gambling which is really fun. So, yeah, I started coding a bit on t
 ## December 27th: Coding
 
 So I spent time coding and testing everything not much to say it was uneverntful
-![Image](Code.png)
+![Image](Images/Code.png)
  **Total time: 1H**
