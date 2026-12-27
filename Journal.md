@@ -42,3 +42,9 @@ Kind of like gambling which is really fun. So, yeah, I started coding a bit on t
 ![Image of page](Images/UpgradePanel.png)
 
 **Total time: 1.5h**
+
+## December 27th: Coding
+
+So I spent time coding and testing everything not much to say it was uneverntful
+![Image](Code.png)
+ **Total time: 1H**
