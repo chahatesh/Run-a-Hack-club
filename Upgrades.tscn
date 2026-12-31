@@ -1,0 +1,429 @@
+[gd_scene format=3 uid="uid://cgjvjdmdi3jy6"]
+
+[ext_resource type="Script" uid="uid://bgt4fiphew30n" path="res://program_name_label.gd" id="1_fkamj"]
+[ext_resource type="Script" uid="uid://d3vaiqs3w2ung" path="res://upgrades.gd" id="1_y0ry1"]
+[ext_resource type="Script" uid="uid://cf1l7opmtu2du" path="res://home_button.gd" id="2_ts0bt"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ts0bt"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y0ry1"]
+bg_color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dytif"]
+bg_color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a455q"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kwhk3"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 11
+corner_radius_top_right = 11
+corner_radius_bottom_right = 11
+corner_radius_bottom_left = 11
+corner_detail = 11
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jht4r"]
+bg_color = Color(0.7176471, 0.14901961, 0.22745098, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oat5j"]
+bg_color = Color(0.9254902, 0.21568628, 0.3137255, 1)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+
+[node name="Node2D" type="Node2D" unique_id=1057476405]
+script = ExtResource("1_y0ry1")
+
+[node name="BackgroundPanel" type="Panel" parent="." unique_id=1894495812]
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ts0bt")
+metadata/_edit_use_anchors_ = true
+
+[node name="TopPanel" type="Panel" parent="BackgroundPanel" unique_id=642878256]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 8.0
+offset_right = 768.0
+offset_bottom = 94.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_y0ry1")
+metadata/_edit_use_anchors_ = true
+
+[node name="ProgramNameLabel" type="Label" parent="BackgroundPanel/TopPanel" unique_id=1115271082 node_paths=PackedStringArray("program_label")]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 7.0
+offset_right = 716.0
+offset_bottom = 78.0
+theme_override_font_sizes/font_size = 50
+horizontal_alignment = 1
+script = ExtResource("1_fkamj")
+program_label = NodePath(".")
+metadata/_edit_use_anchors_ = true
+
+[node name="StatsPanel" type="Panel" parent="BackgroundPanel" unique_id=1967919348]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 110.0
+offset_right = 419.0
+offset_bottom = 574.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dytif")
+metadata/_edit_use_anchors_ = true
+
+[node name="StatsLabel" type="Label" parent="BackgroundPanel/StatsPanel" unique_id=2086671161]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.01724138
+anchor_bottom = 0.010775862
+offset_left = 27.0
+offset_right = 366.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 45
+text = "Stats"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="StatsPanel" type="Panel" parent="BackgroundPanel/StatsPanel" unique_id=1995837983]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 52.0
+offset_right = 361.0
+offset_bottom = 445.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_a455q")
+
+[node name="ReviewersLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel" unique_id=599564284]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 1.0
+offset_right = 285.0
+offset_bottom = 36.0
+theme_override_font_sizes/font_size = 25
+text = "Amount of Reviewers"
+horizontal_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="BackgroundPanel/StatsPanel/StatsPanel/ReviewersLabel" unique_id=1567113106]
+position = Vector2(-28, -30)
+points = PackedVector2Array(0, 123, 316, 123)
+width = 5.0
+
+[node name="AmountLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel/ReviewersLabel" unique_id=1273719801]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 36.0
+offset_right = 221.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 36
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarketersLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel" unique_id=1346147659]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 99.0
+offset_right = 285.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 25
+text = "Amount of Marketer"
+horizontal_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="BackgroundPanel/StatsPanel/StatsPanel/MarketersLabel" unique_id=730157744]
+position = Vector2(-28, -30)
+points = PackedVector2Array(0, 123, 316, 123)
+width = 5.0
+
+[node name="AmountLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel/MarketersLabel" unique_id=1895283052]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 36.0
+offset_right = 221.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 36
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TrainingLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel" unique_id=894250674]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 195.0
+offset_right = 283.0
+offset_bottom = 230.0
+theme_override_font_sizes/font_size = 25
+text = "Training"
+horizontal_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="BackgroundPanel/StatsPanel/StatsPanel/TrainingLabel" unique_id=1082738448]
+position = Vector2(-28, -30)
+points = PackedVector2Array(0, 123, 316, 123)
+width = 5.0
+
+[node name="AmountLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel/TrainingLabel" unique_id=1026397339]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 36.0
+offset_right = 221.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 36
+text = "1%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MoneyLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel" unique_id=1468758981]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 290.0
+offset_right = 284.0
+offset_bottom = 325.0
+theme_override_font_sizes/font_size = 25
+text = "Money Upgrade"
+horizontal_alignment = 1
+
+[node name="Line2D" type="Line2D" parent="BackgroundPanel/StatsPanel/StatsPanel/MoneyLabel" unique_id=81646520]
+position = Vector2(-28, -30)
+points = PackedVector2Array(0, 123, 316, 123)
+width = 5.0
+
+[node name="AmountLabel" type="Label" parent="BackgroundPanel/StatsPanel/StatsPanel/MoneyLabel" unique_id=715008700]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 36.0
+offset_right = 221.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 36
+text = "1%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UpgradesPanel" type="Panel" parent="BackgroundPanel" unique_id=1301933441]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 111.0
+offset_right = 1126.0
+offset_bottom = 575.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dytif")
+metadata/_edit_use_anchors_ = true
+
+[node name="UpgradesLabel" type="Label" parent="BackgroundPanel/UpgradesPanel" unique_id=1751760654]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.010174419
+anchor_top = 0.012931032
+anchor_right = -0.010174419
+anchor_bottom = 0.02586207
+offset_left = 112.0
+offset_top = -7.0
+offset_right = 598.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 45
+text = "Upgrades"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HireReviewerPanel" type="Panel" parent="BackgroundPanel/UpgradesPanel" unique_id=738294632]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 73.0
+offset_right = 336.0
+offset_bottom = 244.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_a455q")
+
+[node name="BuyButton" type="Button" parent="BackgroundPanel/UpgradesPanel/HireReviewerPanel" unique_id=218182043]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 106.0
+offset_right = 279.0
+offset_bottom = 152.0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_kwhk3")
+text = "$100"
+
+[node name="HireLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/HireReviewerPanel" unique_id=902863888]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 302.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 35
+text = "Hire Reviewer"
+horizontal_alignment = 1
+
+[node name="ValueLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/HireReviewerPanel" unique_id=828044162]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 298.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 20
+text = "+12 Reviewes per min"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarketingPanel" type="Panel" parent="BackgroundPanel/UpgradesPanel" unique_id=1686589400]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 74.0
+offset_right = 662.0
+offset_bottom = 243.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jht4r")
+
+[node name="BuyButton" type="Button" parent="BackgroundPanel/UpgradesPanel/MarketingPanel" unique_id=1499579549]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 106.0
+offset_right = 279.0
+offset_bottom = 152.0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_kwhk3")
+text = "$100"
+
+[node name="HireLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/MarketingPanel" unique_id=682293354]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 302.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 35
+text = "Hire Marketer"
+horizontal_alignment = 1
+
+[node name="ValueLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/MarketingPanel" unique_id=457071306]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 298.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 20
+text = "+2 Projects per min"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TrainingPanel" type="Panel" parent="BackgroundPanel/UpgradesPanel" unique_id=898189514]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 259.0
+offset_right = 337.0
+offset_bottom = 428.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jht4r")
+
+[node name="BuyButton" type="Button" parent="BackgroundPanel/UpgradesPanel/TrainingPanel" unique_id=877576566]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 106.0
+offset_right = 279.0
+offset_bottom = 152.0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_kwhk3")
+text = "$100"
+
+[node name="HireLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/TrainingPanel" unique_id=509878439]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 302.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 35
+text = "Train Workers"
+horizontal_alignment = 1
+
+[node name="ValueLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/TrainingPanel" unique_id=1032925245]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 298.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 20
+text = "+10% Increse"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MoneyPanel" type="Panel" parent="BackgroundPanel/UpgradesPanel" unique_id=62965396]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 258.0
+offset_right = 663.0
+offset_bottom = 427.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jht4r")
+
+[node name="BuyButton" type="Button" parent="BackgroundPanel/UpgradesPanel/MoneyPanel" unique_id=1244239783]
+layout_mode = 0
+offset_left = 29.0
+offset_top = 106.0
+offset_right = 279.0
+offset_bottom = 152.0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_kwhk3")
+text = "$100"
+
+[node name="HireLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/MoneyPanel" unique_id=1631026777]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 302.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 35
+text = "Better Funding"
+horizontal_alignment = 1
+
+[node name="ValueLabel" type="Label" parent="BackgroundPanel/UpgradesPanel/MoneyPanel" unique_id=2080310682]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 54.0
+offset_right = 298.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 20
+text = "+10% Increse"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CashPanel" type="Panel" parent="BackgroundPanel" unique_id=1334408932]
+layout_mode = 0
+offset_left = 785.0
+offset_top = 9.0
+offset_right = 1123.0
+offset_bottom = 96.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dytif")
+metadata/_edit_use_anchors_ = true
+
+[node name="CashLabel" type="Label" parent="BackgroundPanel/CashPanel" unique_id=1647351728]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 6.0
+offset_right = 322.0
+offset_bottom = 78.0
+theme_override_font_sizes/font_size = 36
+text = "Cash"
+horizontal_alignment = 3
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HomeButton" type="Button" parent="BackgroundPanel" unique_id=400467209]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 578.0
+offset_right = 290.0
+offset_bottom = 640.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_oat5j")
+text = "Home"
+script = ExtResource("2_ts0bt")

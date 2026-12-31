@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bt13qkn6d7n7" path="res://conformation.gd" id="1_61ji1"]
 [ext_resource type="Script" uid="uid://bk0moc5mcpbwb" path="res://ImportText.gd" id="1_61kk3"]
 [ext_resource type="Script" uid="uid://dwnmfqca63s67" path="res://back_button_conformation.gd" id="2_61ji1"]
+[ext_resource type="Script" uid="uid://dfqkuhga7pksq" path="res://ok_go_button.gd" id="4_l1rap"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l1rap"]
 bg_color = Color(0.9254902, 0.21568628, 0.3137255, 1)
@@ -109,3 +110,4 @@ offset_bottom = 625.0
 theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_kwhk3")
 text = "START"
+script = ExtResource("4_l1rap")
