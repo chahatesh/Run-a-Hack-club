@@ -49,4 +49,14 @@ So I spent time coding and testing everything not much to say it was uneventful
 
 ![Image](Images/Code.png)
 
- **Total time: 1H**
+ **Total time: 0.5H**
+
+ ## December 30th: Done
+
+So I looked over the code, everything looks good, I think I like the game so far. It doesn't have like autosave or anything yet, but I think that's too much for this game so far. I added a few images to it and overall just played through the game and see if everything worked.
+
+Everything worked for me so I think it's good. I'm gonna go upload this to itch.io and submit this. I hope everything goes well.
+
+![Image](Images/images.png)
+
+ **Total time: 0.18H**
