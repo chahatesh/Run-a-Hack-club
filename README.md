@@ -8,10 +8,10 @@ A Godot game where you create and manage your own Hack Club program. Review proj
 
 ## How to play
 
-Review incoming projects and decide whether to approve, reject, or flag them as fraud. Spend your earnings on upgrades to automate reviews and attract more submissions.
+Start the game, you make your program, decide what it is, and things like that. Then, you start reviewing a few projects, get money, so you can hire reviewers and marketers, and make your program big.
 
-## Run locally
+## How I made this
 
-Open `project.godot` in **Godot 4** and press **F6/F5** to run the project.
+So, I didn't want this to be any normal simulator, so I added a custom feature that is pretty cool. So normally things have like a linear scale for upgrades. So for example, like you get an extra two reviews every reviewer you get, but here it's kind of like a gambling thing where it's like you can either get like an extra one review or an extra one review.
 
-[Development journal](Journal.md)
+Like three reviews so it gives a bit of like dynamic and things and they're like kind of rarities and the color changes I think that's pretty cool but otherwise it was pretty fun this is like my first real godot game that I fully made and it was pretty fun so I think it was a good use of like 10 hours.
